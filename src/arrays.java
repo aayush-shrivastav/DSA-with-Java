@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 public class arrays {
     static void main(String[] args) {
 
